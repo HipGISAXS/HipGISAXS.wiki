@@ -3,21 +3,21 @@ Bug (what bug?) reporting: Email: bug-submit@saxs-waxs-gpu.dhcp.lbl.gov and asar
 
 -----------------------------------------------------------------
 ### Table of contents
-  1. LICENSING
-  2. SUPPORTED PLATFORMS
+  1. Licensing
+  2. Supported Platforms
     * Operating System Platforms
     * System Hardware (Compute Environment)
     * System Hardware (Processor Architectures)
-  3. SOFTWARE PRE_REQUISITES
-  4. HipGISAXS DIRECTORY LAYOUT
-  5. TO BUILD THE APPLICATION AND LIBRARY
-  6. TO USE THE HIPGISAXS LIBRARY IN YOUR OWN APPLICATION
-  7. TO RUN THE APPLICATION
+  3. Software Prerequisites
+  4. HipGISAXS Directory Layout
+  5. To Build the Application and Library
+  6. To Use HipGISAXS Library in you own Application
+  7. To Run the HipGISAXS Application
     * Interactively on Dirac (NERSC)
     * Submit batch job for multiple GPU nodes on Dirac (NERSC)
     * Interactively on a generic Linux machine equipped with GPU
-  8. INPUTS
-  9. SPECIAL BUILD INSTRUCTIONS FOR SPECIFIC SYSTEMS
+  8. Inputs
+  9. Special Build Instructions for Specific Systems
     * On Carver/Dirac at NERSC
     * On Hopper/Edison at NERSC
     * On Titan at OLCF
