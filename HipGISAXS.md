@@ -8,11 +8,11 @@ For a quick introduction, start with the main webpage for HipGISAXS: http://port
 Bug and issue tracking is hosted at (internal access only): http://saxs-waxs-gpu.dhcp.lbl.gov/bugzilla
 
 ### Contents
-1. News
-2. License
-3. Citation
-4. Developers
-5. Download
-6. Installation
-7. Running HipGISAXS
-8. Publications
+1. [News](https://github.com/HipGISAXS/HipGISAXS/wiki/News)
+2. [License](https://github.com/HipGISAXS/HipGISAXS/wiki/License)
+3. [Citation](https://github.com/HipGISAXS/HipGISAXS/wiki/Citation)
+4. [Developers](https://github.com/HipGISAXS/HipGISAXS/wiki/Developers)
+5. [Downloading](https://github.com/HipGISAXS/HipGISAXS/wiki/Downloading)
+6. [Installation](https://github.com/HipGISAXS/HipGISAXS/wiki/Installation)
+7. [Running](https://github.com/HipGISAXS/HipGISAXS/wiki/Running)
+8. [Publications](https://github.com/HipGISAXS/HipGISAXS/wiki/Publications)
