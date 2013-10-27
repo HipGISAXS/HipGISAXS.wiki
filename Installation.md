@@ -6,13 +6,13 @@
 * [HipGISAXS Directory Layout](Installation#hipgisaxs-directory-layout)
 * [Installing HipGISAXS](Installation#installing-hipgisaxs)
 
----
+---   
 ### Supported Platforms
 
----
+---   
 ### Operating System Platforms
 
----
+---   
 ### System Hardware (Compute Environment)
 
 ---
