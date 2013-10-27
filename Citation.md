@@ -1,4 +1,4 @@
-When using the HipGISAXS software, please cite it as following in your work:
+When using the HipGISAXS software, please cite the following in your work:
 
 1. S. Chourou, A. Sarje, X.S. Li, E. Chan, A. Hexemer, "**HipGISAXS: A High Performance Computing Code for Simulating Grazing Incidence X-Ray Scattering Data**," _Journal of Applied Crystallography_, vol. 46, 2013.
 
