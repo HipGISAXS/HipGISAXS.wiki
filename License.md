@@ -1,3 +1,4 @@
+
 ### HipGISAXS v1.0 LICENSING
 ========================
 The HipGISAXS software is only available to be downloaded and used by employees
@@ -7,6 +8,7 @@ User License Agreement before downloading the software. By downloading the
 software, you are agreeing to be bound by the terms of this Non-Commercial End
 User License Agreement. This EULA is also provided as a PDF file along with
 the documentation.
+
 
 ### BERKELEY LAB HipGISAXS NON-COMMERCIAL END USER LICENSE AGREEMENT
 ================================================================
