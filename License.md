@@ -1,6 +1,5 @@
-
 ### HipGISAXS v1.0 LICENSING
-========================
+----------------------------
 The HipGISAXS software is only available to be downloaded and used by employees
 of academic research institutions, not-for-profit research laboratories, or
 governmental research facilities. Please read the following Non-Commercial End
@@ -11,7 +10,7 @@ the documentation.
 
 
 ### BERKELEY LAB HipGISAXS NON-COMMERCIAL END USER LICENSE AGREEMENT
-================================================================
+----------------------------
 Software: HipGISAXS
 Version: 1.0
 
