@@ -7,3 +7,4 @@ Alternatively, you can clone the project with Git by running either:
 * Mirror site: `git clone https://github.com/HipGISAXS/HipGISAXS.git`
    
 **Tip.** Cloning from Git will enable you to easily update your copy to the latest versions whenever HipGISAXS is updated. To do so, simply go to your cloned directory and type `git pull`.
+
