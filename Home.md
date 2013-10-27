@@ -8,8 +8,8 @@ For a quick introduction, start with the main webpage for HipGISAXS: <http://por
 Bug and issue tracking is hosted at (internal access only): <http://saxs-waxs-gpu.dhcp.lbl.gov/bugzilla>
 
 ### Contents
-1. [News][News]
-2. [License](License)
+1. [News](wiki/News)
+2. [License](wiki/License)
 3. [Citation](Citation)
 4. [Developers](Developers)
 5. [Download](Download)
