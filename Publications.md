@@ -7,3 +7,7 @@ The following is a list of publications on HipGISAXS development:
 3. S. Chourou, A. Sarje, X. Li, E. Chan, A. Hexemer, "**[High-Performance GISAXS Code for Polymer Science](http://www.srps5.org/www.srps5.org/HOME.html)**," _Synchrotron Radiation in Polymer Science_, April, 2012
 
 4. A. Sarje, X.S. Li, A. Hexemer, "**Tuning HipGISAXS on Multi and Many Core Supercomputers**," _Performance Modeling, Benchmarking and Simulation of High Performance Computer Systems at Supercomputing (SC'13)_, November, 2013.
+
+5. A. Sarje, J. Pien, X.S. Li, E. Chan, S. Chourou, A. Hexemer, A. Scholz, E. Kramer, "**[Large-scale Nanostructure Simulations from X-ray Scattering Data On Graphics Processor Clusters](http://escholarship.ucop.edu/uc/item/7dv6560m)**", LBNL Tech. Report, LBNL LBNL-5351E, May 15, 2012.
+
+6. A. Sarje, J. Pien, X.S. Li, E. Chan, S. Chourou, A. Hexemer, A. Scholz, E. Kramer, "**[GPU Clusters for Large-Scale Analysis of X-ray Scattering Data](http://developer.download.nvidia.com/GTC/PDF/GTC2012/Posters/P0497_GPU_Clusters_by_Abhinav_Sarje.pdf)**", GPU Technology Conference (GTC), January 2012.
