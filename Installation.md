@@ -8,15 +8,19 @@
 
 ---   
 ### Supported Platforms
+The following are the platforms on which HipGISAXS has been tested.   
+It may support other platforms as well, but has not been tested. Give it a try.
 
----   
-### Operating System Platforms
+#### Operating Systems
+1. GNU/Linux x86_64: Ubuntu, Red Hat Linux, SUSE Linux, Cray Linux Environment (XT5, XE5, XK7, XE6, XC30).
+2. Darwin x86_64: Mac OS X (Lion, Mountain Lion, Mavericks).   
 
----   
-### System Hardware (Compute Environment)
+You could try HipGISAXS on any 64-bit UNIX based OS, but it may or may not support it. Please let us know about your platform (except Windows!) so that we can include it in our support list.
 
----
-### System Hardware (Processor Architectures)
+#### System Hardware (Compute Environment)
+
+
+#### System Hardware (Processor Architectures)
 
 ___
 ### Software Prerequisites
@@ -26,4 +30,3 @@ ___
 
 ---
 ### Installing HipGISAXS
-
