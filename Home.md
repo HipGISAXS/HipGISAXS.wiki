@@ -12,7 +12,7 @@ Bug and issue tracking is hosted at (internal access only): http://saxs-waxs-gpu
 2. [License](https://github.com/HipGISAXS/HipGISAXS/wiki/License)
 3. [Citation](https://github.com/HipGISAXS/HipGISAXS/wiki/Citation)
 4. [Developers](https://github.com/HipGISAXS/HipGISAXS/wiki/Developers)
-5. [Downloading](https://github.com/HipGISAXS/HipGISAXS/wiki/Downloading)
+5. [Download](https://github.com/HipGISAXS/HipGISAXS/wiki/Download)
 6. [Installation](https://github.com/HipGISAXS/HipGISAXS/wiki/Installation)
 7. [Running](https://github.com/HipGISAXS/HipGISAXS/wiki/Running)
 8. [Publications](https://github.com/HipGISAXS/HipGISAXS/wiki/Publications)
