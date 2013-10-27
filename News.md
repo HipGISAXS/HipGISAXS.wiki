@@ -1,1 +1,1 @@
-Latest news and updates about HipGISAXS will come here.
+* Watch out for HipGISAXS version 1.0 to be released soon!
