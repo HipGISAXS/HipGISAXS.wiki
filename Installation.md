@@ -4,7 +4,7 @@
 * [System Hardware (Processor Architectures)](Installation#system-hardware)
 * [Software Prerequisites](Installation#software-prerequisites)
 * [HipGISAXS Directory Layout](Installation#hipgisaxs-directory-layout)
-* [Installing HipGISAXS](#installing-hipgisaxs)
+* [Installing HipGISAXS](Installation#installing-hipgisaxs)
 
 ### Supported Platforms
 ### Operating System Platforms
