@@ -115,6 +115,14 @@ On Mac OSX with Homebrew, use:
 
 #### Numeric extension to Boost Generic Image Library (GIL).
 
+Download the file 'numeric.zip' from a link mentioned above. Unzip the file, generating a directory named 'numeric'. Copy this directory to your Boost installation under 'boost/gil/extensions/'. For example:
+
+    $ wget http://gil-contributions.googlecode.com/svn/trunk/numeric.zip
+    $ unzip numeric.zip
+    $ sudo cp -r numeric {INCLUDE_ROOT}/boost/gil/extension
+
+Where INCLUDE_ROOT is the path to your Boost include directory (such as /usr/local/include).
+
 #### OpenMPI.
 
 #### Tiff Library.
@@ -128,4 +136,3 @@ On Mac OSX with Homebrew, use:
 ---
 ### Installing HipGISAXS
 
-After downloading, unzip the file, generating a directory named 'numeric'. Copy this directory under boost/gil/extensions/ at your Boost installation location.
