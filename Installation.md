@@ -4,6 +4,7 @@
     * [System Hardware (Processor Architectures)](Installation#system-hardware-processor-architectures)
 * [Software Prerequisites](Installation#software-prerequisites)
 * [HipGISAXS Directory Layout](Installation#hipgisaxs-directory-layout)
+* [Installing Prerequisites](Installation#installing-prerequisites)
 * [Installing HipGISAXS](Installation#installing-hipgisaxs)
 
 ---   
@@ -29,6 +30,9 @@ You could try HipGISAXS on any 64-bit UNIX based OS, but it may or may not suppo
 + AMD/Intel 64-bit processors. We have not extensively tested on various types of processors yet.
 + _Optional._ Fermi or Kepler based Nvidia GPUs with compute capability >= 2.0.
 + _Optional._ Intel MIC based Intel Phi coprocessors. Requires Intel compilers version >= 13.1.0.146.
+
+#### In Short
++ If your system is MAC OSX or Linux, most likely HipGISAXS can be installed on it.
 
 ___
 ### Software Prerequisites
@@ -85,6 +89,11 @@ In general, the following are the requirements of the HipGISAXS software:
     + obj/          : All the object files generated during build are stored here.
     + samples/      : This contains some compilable code samples on how to use the HipGISAXS library.
     + src/          : This is the main source directory containing the full code within subdirectories.
+
+---
+### Installing Prerequisites
+
+
 
 ---
 ### Installing HipGISAXS
