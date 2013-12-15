@@ -6,6 +6,8 @@ On this wiki, you will find detailed information about HipGISAXS. It covers down
 For a quick introduction, start with the main webpage for HipGISAXS: <http://portal.nersc.gov/project/m1285/hipgisaxs.html>.   
 Bug and issue tracking is hosted at (internal access only): <http://saxs-waxs-gpu.dhcp.lbl.gov/bugzilla>.
 
+If you use HipGISAXS in your work, please cite our papers. Go to [citation](wiki/Citation).
+
 ### Contents
 1. [News](wiki/News)
 2. [License](wiki/License)
