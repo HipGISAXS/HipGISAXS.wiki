@@ -5,3 +5,6 @@
 
 #### 11.15.2013
 * HipGISAXS flagship paper published: [**HipGISAXS: a high-performance computing code for simulating grazing-incidence X-ray scattering data**. Journal of Applied Crystallography, vol. 46, no. 6, pp. 1781-1795, 2013.](http://dx.doi.org/10.1107/S0021889813025843)
+
+#### 11.14.2012
+* HipGISAXS parallel code paper, [**Massively Parallel X-Ray Scattering Simulations**,  presented at Supercomputing (SC12) conference, 2012.](http://sc12.supercomputing.org/schedule/event_detail.php?evid=pap613)
