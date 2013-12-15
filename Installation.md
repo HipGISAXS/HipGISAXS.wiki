@@ -2,6 +2,7 @@
     * [Operating Systems](Installation#operating-systems)
     * [System Hardware (Compute Environment)](Installation#system-hardware-compute-environment)
     * [System Hardware (Processor Architectures)](Installation#system-hardware-processor-architectures)
+    * [In Short](Installation#in-short)
 * [Software Prerequisites](Installation#software-prerequisites)
 * [HipGISAXS Directory Layout](Installation#hipgisaxs-directory-layout)
 * [Installing Prerequisites](Installation#installing-prerequisites)
@@ -93,7 +94,36 @@ In general, the following are the requirements of the HipGISAXS software:
 ---
 ### Installing Prerequisites
 
+#### GNU C/C++ Compilers.
+There is a high chance that you have it already. To check the version, enter at the prompt:
 
+    $ gcc --version
+
+If it is installed, you will get an output with the version number. Make sure this version is compatible with HipGISAXS.
+
+If not, there are multiple ways you can install GNU compilers depending on your system.
+For example, on Ubuntu Linux, use:
+
+    $ sudo apt-get install gcc-4.6 g++-4.6
+
+On Mac OSX with Homebrew, use:
+
+    $ brew install gcc46
+
+
+#### Boost Libraries.
+
+#### Numeric extension to Boost Generic Image Library (GIL).
+
+#### OpenMPI.
+
+#### Tiff Library.
+
+#### Parallel HDF5.
+
+#### Scons.
+
+#### Nvidia CUDA.
 
 ---
 ### Installing HipGISAXS
