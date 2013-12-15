@@ -35,36 +35,36 @@ ___
 The HipGISAXS software uses several third-party libraries, and they need to be installed and available on your system in order to compile and run HipGISAXS. First check if these are already available on your system before proceeding to installation. If any of these are not installed, you can download and install them yourself.   
 The following are the requirements of HipGISAXS software:
    
-1. C/C++ compilers:   
+1. **C/C++ compilers.**   
     * GNU version >= 4.3 and <= 4.7, OR,   
     * Intel version >= 13.1.0.146.   
   Other compilers might work, but have not been tested.    
   **Note 1.** If compiling with GPU support enabled using GNU, compiler version needs to be >= 4.3 and **<= 4.6**.    
   **Note 2.** If compiling with MIC support enabled, Intel compilers are necessary.    
   **Tip.** Recommended GNU compiler 4.6 for GPU enabled version.
-2. _Optional._ Nvidia CUDA version > 4.x.    
+2. _Optional._ **Nvidia CUDA version > 4.x.**    
 CUDA can be obtained from <http://developer.nvidia.com/cuda/cuda-downloads>.    
     **Tip.** CUDA version >= 5.0 recommended.    
     **Note.** CUDA is NOT required if compiling without GPU support. It is necessary to enable GPU support.
-3. OpenMPI version > 1.4.4.    
+3. **OpenMPI version > 1.4.4.**    
 OpenMPI can be obtained from <http://www.open-mpi.org/software>.    
     **Note 1.** Currently, even if you do not plan to use MPI, the compilation process still needs MPI. This requirement will be removed in future.    
-    **Note 2.** Alternative implementations of MPI can also be used, such as [MPICH2]() and [MVAPICH]().
-4. C++ Boost libraries version >= 1.49.    
+    **Note 2.** Alternative implementations of MPI can also be used, such as [MPICH2](http://www.mpich.org) and [MVAPICH](http://mvapich.cse.ohio-state.edu/).
+4. **C++ Boost libraries version >= 1.49.**    
 Boost can be obtained from <http://www.boost.org>.
-5. Numeric extension to Boost Generic Image Library (GIL).    
+5. **Numeric extension to Boost Generic Image Library (GIL).**    
 Numeric extension to Boost GIL can be obtained from the following sources (file name 'numeric.zip'):     
     * <http://sourceforge.net/adobe/genimglib/wiki/Downloads>.
     * <http://gil-contributions.googlecode.com/svn/trunk>.    
 See installation instructions below on how to install this extension.
-5. Parallel HDF5 library.    
+5. **Parallel HDF5 library.**    
 HDF5 can be obtained from <http://www.hdfgroup.org/downloads>.    
 **Note.** HDF5 requires zlib and szip.     
-zlib can be obtained from <http://www.zlib.net>.    
-szip can be obtained from <http://www.hdfgroup.org/doc_resource/SZIP>.
-6. Tiff Library (libtiff).    
+**zlib** can be obtained from <http://www.zlib.net>.    
+**szip** can be obtained from <http://www.hdfgroup.org/doc_resource/SZIP>.
+6. **Tiff Library (libtiff).**    
 Tiff library can be obtained from <http://www.libtiff.org>.
-7. Scons version >= 2.0, for installation.    
+7. **Scons version >= 2.0**, for installation.    
 Scons can be obtained from <http://www.scons.org>.
 
 ---
