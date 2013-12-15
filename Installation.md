@@ -81,7 +81,7 @@ In general, the following are the requirements of the HipGISAXS software:
     + doc/          : This contains detailed documentation of HipGISAXS.
     + inputs/       : This gives some sample input files to HipGISAXS program in HiG format.
     + lib/          : The HipGISAXS library, libhipgisaxs.a, is generated here.
-    + man/           : This has the HipGISAXS man pages.
+    + man/          : This has the HipGISAXS man pages.
     + obj/          : All the object files generated during build are stored here.
     + samples/      : This contains some compilable code samples on how to use the HipGISAXS library.
     + src/          : This is the main source directory containing the full code within subdirectories.
