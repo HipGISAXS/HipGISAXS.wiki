@@ -7,6 +7,12 @@
 * [HipGISAXS Directory Layout](Installation#hipgisaxs-directory-layout)
 * [Installing Prerequisites](Installation#installing-prerequisites)
 * [Installing HipGISAXS](Installation#installing-hipgisaxs)
+    * [Basic CPU version](Installation#basic-cpu-version-installation)
+    * [Single node with Nvidia GPU](Installation#single-node-with-nvidia-gpu)
+    * [Single node with Intel MIC](Installation#single-node-with-intel-mic)
+    * [Multiple CPU system](Installation#multiple-cpu-system-for-mpi-support)
+    * [Multiple CPU system with Nvidia GPUs](Installation#multiple-cpu-system-with-nvidia-gpu-on-each-node)
+    * [Multiple CPU system with Intel MICs](Installation#multiple-cpu-system-with-intel-mic-on-each-node)
 
 ---   
 ### Supported Platforms
@@ -153,6 +159,12 @@ Some examples for specialized installations are given below.
 
     $ scons --with-cuda --extrapath=...
 
+#### Single node with Intel MIC
+
+    $ scons --with-mic --extrapath=...
+
+**Note.** Intel compilers are necessary for MIC support.
+
 #### Multiple CPU system (for MPI support)
 
     $ scons --with-mpi --extrapath=...
@@ -161,3 +173,8 @@ Some examples for specialized installations are given below.
 
     $ scons --with-cuda --with-mpi --extrapath=...
 
+#### Multiple CPU system with Intel MIC on each node
+
+    $ scons --with-mic --with-mpi --extrapath=...
+
+**Note.** Intel compilers are necessary for MIC support.
