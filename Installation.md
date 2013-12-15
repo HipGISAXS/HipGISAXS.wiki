@@ -178,3 +178,5 @@ Some examples for specialized installations are given below.
     $ scons --with-mic --with-mpi --extrapath=...
 
 **Note.** Intel compilers are necessary for MIC support.
+
+If all goes well, the software binary/executable will be generated into the 'bin' directory and hipgisaxs library into the 'lib' directory. 
