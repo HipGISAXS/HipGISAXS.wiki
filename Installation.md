@@ -110,7 +110,6 @@ On Mac OSX with Homebrew, use:
 
     $ brew install gcc46
 
-
 #### Boost Libraries.
 
 #### Numeric extension to Boost Generic Image Library (GIL).
@@ -135,4 +134,30 @@ Where INCLUDE_ROOT is the path to your Boost include directory (such as /usr/loc
 
 ---
 ### Installing HipGISAXS
+
+Once all the prerequisites are successfully installed, use Scons to install HipGISAXS along with list of the directory paths to the installed software:
+
+    $ cd hipgisaxs
+    $ scons --extrapath=PATH1,PATH2,...
+
+Some examples for specialized installations are given below.
+
+#### Basic CPU version installation
+
+    $ scons --extrapath=/usr/local/openmpi,/usr/local/boost,/usr/local/hdf5,/usr/local/tiff,/usr/local/szip
+
+**Note 1.** The list of paths is an example. They may be different on your system.    
+**Note 2.** Currently OpenMPI is required even if you do not plan to use the multi-node version of HipGISAXS. This dependency will be removed in future.
+
+#### Single node with Nvidia GPU
+
+    $ scons --with-cuda --extrapath=...
+
+#### Multiple CPU system (for MPI support)
+
+    $ scons --with-mpi --extrapath=...
+
+#### Multiple CPU system with Nvidia GPU on each node
+
+    $ scons --with-cuda --with-mpi --extrapath=...
 
