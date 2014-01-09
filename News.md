@@ -1,5 +1,9 @@
 * Watch out for HipGISAXS version 1.0 to be released soon!
 
+#### 01.09.2014
+* HipGISAXS main website moved to [new location.](http://portal.nersc.gov/project/als/hipgisaxs)
+* Main HipGISAXS git repo moved to `portal.nersc.gov/project/als/hipgisaxs/git/hipgisaxs.git`.
+
 #### 11.18.2013
 * HipGISAXS performance optimization paper, [**Tuning HipGISAXS on Multi and Many Core Supercomputers**, presented at Performance Modeling, Benchmarking and Simulations of High Performance Computer Systems workshop at Supercomputing (SC13) conference, 2013.](http://www.dcs.warwick.ac.uk/~sdh/pmbs13papers/pmbs1430.pdf)
 
