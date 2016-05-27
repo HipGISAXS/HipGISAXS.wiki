@@ -1,6 +1,6 @@
 You can download the HipGISAXS software as a compressed file from either:   
-* [Main site at Berkeley Lab.](http://portal.nersc.gov/project/als/hipgisaxs/gitweb/hipgisaxs.cgi?p=hipgisaxs.git;a=snapshot;h=refs/heads/master;sf=tgz)
-* [Mirror site at GitHub.](https://github.com/HipGISAXS/HipGISAXS/archive/master.zip)
+* [Main site at Berkeley Lab.](http://portal.nersc.gov/project/als/hipgisaxs/downloads/hipgisaxs-v1.0.tar.gz)
+* [Mirror site at GitHub.](https://github.com/HipGISAXS/HipGISAXS/archive/v1.0.zip)
 
 Alternatively, you can clone the project with Git by running either:   
 * Main site: `git clone http://portal.nersc.gov/project/als/hipgisaxs/git/hipgisaxs.git`
