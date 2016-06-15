@@ -1,1 +1,1 @@
-Troubleshooting stuff will come here.
+If you are experiencing some troubles installing or using HipGISAXS, please see if your issue is addressed below. If not, send an email to `asarje@lbl.gov`.
