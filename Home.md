@@ -4,7 +4,7 @@ Welcome to the HipGISAXS wiki!
 
 On this wiki you will find detailed information about HipGISAXS. It covers downloading, building and running the software as well as background details about the software. More documentation is routinely added.
 
-For a quick introduction, start with the main webpage for HipGISAXS: <http://portal.nersc.gov/project/als/hipgisaxs>.   
+For a quick introduction, start with the main webpage for HipGISAXS: <https://hipgisaxs.github.io>.   
 
 If you use HipGISAXS in your work, please cite our papers. Go to [citation](wiki/Citation).
 
